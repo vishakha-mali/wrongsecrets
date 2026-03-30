@@ -12,10 +12,10 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "minimatch": ">=10.0.1"
+    "minimatch": ">=10.2.4"
   },
   "devDependencies": {
-    "minimatch": ">=10.0.1",
+    "minimatch": ">=10.2.4",
     "javascript-obfuscator": "^4.1.1"
   }
 }
